@@ -1,2 +1,3 @@
 window.sendLead=function(e){e.preventDefault();alert('Draft preview: the quote form is turned off until the site goes live.');return false;};
 document.addEventListener('DOMContentLoaded',function(){var b=document.createElement('div');b.textContent='DRAFT PREVIEW - not the live site';b.style.cssText='position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#111;color:#fff;text-align:center;font:600 13px/2.2 system-ui,sans-serif;opacity:.9';document.body.appendChild(b);});
+document.addEventListener('DOMContentLoaded',function(){var s=document.createElement('style');s.textContent='.sticky{bottom:28px!important}body{padding-bottom:84px}';document.head.appendChild(s);});
